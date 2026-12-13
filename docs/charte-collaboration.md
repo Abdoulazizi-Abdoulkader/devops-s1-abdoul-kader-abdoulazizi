@@ -5,7 +5,7 @@ un historique lisible, des revues utiles et des intégrations sans surprise.
 
 ## 1. Convention de nommage des branches
 
-- `main` : branche principale, toujours stable et livrable. Aucun commit direct.
+- `main` : branche principale, toujours stable et livrable. Aucun développement direct : seuls le commit d'initialisation et l'ajout des preuves de l'activité y sont faits.
 - Branches courtes, créées depuis `main` à jour, format `type/description-courte` :
   - `feature/...` : nouvelle fonctionnalité (ex. `feature/charte-collaboration`)
   - `fix/...` : correction d'anomalie (ex. `fix/lien-readme`)
@@ -17,7 +17,7 @@ un historique lisible, des revues utiles et des intégrations sans surprise.
 ## 2. Règles de commits
 
 - **Atomique** : un commit = une intention. On ne mélange pas correction et nouveauté.
-- **Message explicite** à l'impératif, 50 caractères maximum pour le titre :
+- **Message explicite** à l'impératif, titre de 50 caractères conseillés (72 au maximum) :
   `Ajouter la section sur les conflits`, et non `modifs` ou `update`.
 - Si nécessaire, un corps de message après une ligne vide explique le *pourquoi*.
 - Vérifier avant de committer : `git status` puis `git diff --cached`.
@@ -61,4 +61,4 @@ Une contribution est terminée lorsque :
 - [ ] la branche est fusionnée dans `main` par `git merge --no-ff` et `main` est publiée ;
 - [ ] un clone neuf restitue les fichiers et l'historique ;
 - [ ] aucun secret ni fichier inutile n'est présent ;
-- [ ] la branche de fonctionnalité est supprimée.
+- [ ] la branche de fonctionnalité est supprimée une fois la fusion vérifiée (conservée ici comme preuve de l'activité).
